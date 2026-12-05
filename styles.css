@@ -85,9 +85,12 @@ p { color: var(--muted); line-height: 1.6; }
 .option.correct-answer { border-color: var(--green); background: var(--green-soft); color: var(--green); }
 .option.selected-correct .option-key, .option.correct-answer .option-key { background: #c9efda; color: var(--green); }
 .option.selected-wrong .option-key { background: #ffd3d9; color: var(--red); }
+.option.selected-review { border-color: #c58a16; background: #fff4d6; color: #8a5a00; }
+.option.selected-review .option-key { background: #ffe4a3; color: #8a5a00; }
 .feedback { margin-top: 20px; border-radius: 13px; padding: 16px 17px; border: 1px solid; }
 .feedback.correct { border-color: #b7e7ca; background: var(--green-soft); }
 .feedback.wrong { border-color: #ffc2ca; background: var(--red-soft); }
+.feedback.review { border-color: #efd28b; background: #fff9e8; }
 .feedback strong { display: block; margin-bottom: 6px; }
 .feedback p { margin: 0; color: var(--ink); font-size: 14px; }
 .quiz-footer { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-top: 20px; }
