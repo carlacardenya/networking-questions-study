@@ -10,7 +10,7 @@ const VERIFIED_ANSWERS = {
   q061:0,q062:3,q063:2,q064:1,q065:2,q066:0,q067:2,q068:3,q069:1,q070:0,
   q071:2,q072:1,q073:3,q074:2,q075:1,q076:0,q077:0,q078:3,q079:2,q080:0
 };
-QUESTIONS.forEach(q=>{
+window.QUESTIONS.forEach(q=>{
   if (Number.isInteger(VERIFIED_ANSWERS[q.id])) {
     q.a = VERIFIED_ANSWERS[q.id];
     q.e = `According to the Networking fundamentals notes, option ${String.fromCharCode(65 + q.a)} matches the definition, protocol behaviour, or calculation required by the question.`;
